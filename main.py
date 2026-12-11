@@ -6,4 +6,5 @@ line = (
     "You snoozed me 47 times. "
     "The 40 tabs are hostages."
 )
+assert len(line) <= 199
 print(line)
